@@ -829,6 +829,8 @@ An overview of different sources of startup investment, including friends and fa
 
 The resource also discusses alternatives such as bootstrapping and debt financing.
 
+### [BDC - Is it time to bring an investor into your business?](https://www.bdc.ca/en/articles-tools/money-finance/get-financing/time-to-bring-investor-into-your-business)
+
 ## Put it into practice
 
 Develop a funding strategy that supports your company's next stage of growth.
