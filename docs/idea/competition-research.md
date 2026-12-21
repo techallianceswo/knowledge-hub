@@ -142,6 +142,8 @@ Look for patterns across several competitors rather than relying on a single rev
 
 Use your findings to identify potential opportunities, but avoid assuming that every competitor weakness represents an unmet customer need.
 
+Additionally, keep in mind that different providers can offer their products to different customer groups based on what differentiates them -while some clients might be seeking the cheapest option, others might prefer the best available quality, for example.
+
 ## Tech support
 
 ### [ChatGPT](https://chatgpt.com/) / [Claude](https://claude.ai/) / [DeepSeek](https://www.deepseek.com/) / [Augure](https://augureai.ca)[1]
@@ -293,7 +295,7 @@ Present the results in a structured report with tables, concise explanations, an
 
 **Important:** AI-generated research should be treated as a starting point, not a completed competitive analysis.
 
-AI tools can overlook competitors, misinterpret reviews, use outdated information, or produce unsupported claims.
+AI tools can hallucinate, overlook competitors, misinterpret reviews, use outdated information, or produce unsupported claims.
 
 Verify important findings using original sources and, whenever possible, complement online research with conversations with potential customers.
 
@@ -345,6 +347,6 @@ Use your findings to prepare a short summary of the competitive landscape and th
 
 Your analysis doesn't need to be exhaustive. It should give you a clearer understanding of the market and help you decide what to explore next.
 
-Consider reviewing your findings with your TechAlliance advisor to identify assumptions worth testing during the Discovery stage.
+Consider reviewing your findings with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) to identify assumptions worth testing during the Discovery stage.
 
 As your business evolves, revisit your analysis to account for new competitors, changing customer needs, and developments in your market.
