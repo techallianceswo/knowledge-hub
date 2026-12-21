@@ -116,6 +116,8 @@ Place each competitor on the map according to its position on those two characte
 
 You can also include your proposed solution to visualize where you intend to compete.
 
+![A perceptual map example](/knowledge-hub/assets/images/perceptual_map.svg)
+
 A perceptual map can help you identify crowded areas of the market, possible positioning opportunities, and differences between competitors.
 
 **Choose characteristics that matter to your target customers.** A map based on irrelevant factors may look useful without providing meaningful insight.
