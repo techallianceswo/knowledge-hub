@@ -190,4 +190,4 @@ Ask for feedback, make adjustments, and practise again.
 
 Your elevator pitch will change as your business develops. Keep your different versions accessible, revisit them as you learn, and update them when your business direction or priorities change.
 
-Consider practising your pitches with your TechAlliance advisor to identify opportunities to make your message clearer and more relevant to each audience.
+Consider practising your pitches with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) to identify opportunities to make your message clearer and more relevant to each audience.
