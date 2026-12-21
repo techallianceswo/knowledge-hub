@@ -12,11 +12,11 @@ You don't need to have all the answers yet. This is your opportunity to research
 
 The resources in this section can help you:
 
-- **Define the problem:** Understand the challenge your idea aims to address and why it matters.
-- **Identify potential customers:** Explore who might benefit from your solution and what their needs may be.
-- **Research your market:** Learn about your industry, existing solutions, and competitors.
-- **Clarify your value proposition:** Consider what makes your idea relevant to potential customers.
-- **Identify your assumptions:** Recognize what you know, what you believe, and what you still need to investigate.
+- **Define the problem:** Understand the challenge your idea aims to address and why it matters. Keep in mind that people will buy solutions to the pain points they face, and not find problems for the solution you want to sell.
+- **Identify potential customers:** Explore who might benefit from your solution and what their needs may be. What demographics face the problem you're exploring?
+- **Research your market:** Learn about your industry, existing solutions, and competitors or alternatives.
+- **Clarify your value proposition:** Consider what makes your idea relevant to potential customers. Why should they hire you/your product?
+- **Identify your assumptions:** Recognize what you know, what you believe, and what you still need to investigate -always be humble and assume you will never know everything about any market!
 
 ## How to use these resources
 
