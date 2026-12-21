@@ -94,4 +94,4 @@ Focus on what you currently know, and make note of any assumptions or questions 
 
 You don't need to fill in every section perfectly. Use the canvas to organize your thinking and identify what you should explore next.
 
-Consider sharing your draft with your TechAlliance advisor to discuss your assumptions and priorities.
+Consider sharing your draft with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) to discuss your assumptions and priorities.
