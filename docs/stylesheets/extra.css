@@ -46,3 +46,12 @@
 .md-typeset a[href^="http"] {
   target: _blank;
 }
+
+.md-typeset blockquote {
+  border-left: 4px solid #EF4347;
+  background-color: #F1F1F1;
+  padding: 1rem 1.5rem;
+  border-radius: 0 8px 8px 0;
+  font-style: italic;
+  color: #131314;
+}
