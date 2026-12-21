@@ -53,7 +53,7 @@ Instead, ask questions such as:
 
 These questions encourage people to share specific experiences rather than speculate about what they might do in the future.
 
-**What customers have done is generally more useful evidence than what they say they might do.**
+> **What customers have done is generally more useful evidence than what they say they might do.**
 
 ## Who should you interview?
 
