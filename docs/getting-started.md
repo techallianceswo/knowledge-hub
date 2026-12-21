@@ -70,7 +70,7 @@ Consider bringing these questions to your next conversation:
 - What questions or challenges remain?
 - What should I focus on next?
 
-Your TechAlliance advisor can help you reflect on your findings, identify relevant opportunities, and consider your next steps.
+Your [TechAlliance advisor](https://www.techalliance.ca/book-a-call/) can help you reflect on your findings, identify relevant opportunities, and consider your next steps.
 
 ## Make the most of your learning
 
