@@ -147,7 +147,7 @@ TAM, SAM, and SOM are market-sizing concepts that help you understand the potent
 
 These estimates can help you understand whether a potential customer segment represents a meaningful opportunity.
 
-Avoid relying on broad industry figures without considering whether the customers included are relevant to your specific solution.
+Avoid relying on broad industry figures without considering whether the customers included are relevant to your specific solution. Also, keep in mind that total capital spent in specific markets does not represent your new business potential -for instance, $2 billion spent in healthcare annually doesn't mean that potential customers spend that amount of money buying alternatives to your future product.
 
 For an early-stage venture, a smaller, clearly defined market estimate supported by reasonable assumptions may be more useful than a large figure with little connection to your target customers.
 
@@ -373,7 +373,7 @@ Keep conclusions practical, evidence-based, and clear about uncertainty.
 
 **Important:** AI-assisted market research can help you identify potential opportunities, but it cannot confirm that customers need or will purchase your solution.
 
-AI tools may rely on incomplete data, outdated reports, or assumptions that don't reflect your specific market.
+AI tools may hallucinate, rely on incomplete data, outdated reports, or assumptions that don't reflect your specific market.
 
 Verify important findings using original sources and use customer conversations to investigate whether your proposed segments experience the problem you're trying to solve.
 
@@ -450,6 +450,6 @@ Write a short statement explaining:
 
 Your initial customer segments don't need to be perfect. They're a starting point for learning more about your market.
 
-Consider reviewing your findings and early adopter hypothesis with your TechAlliance advisor before moving into customer discovery.
+Consider reviewing your findings and early adopter hypothesis with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) before moving into customer discovery.
 
 The next step is to speak with potential customers, understand their experiences, and investigate whether the problem you've identified is important enough for them to address.
