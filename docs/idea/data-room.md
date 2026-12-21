@@ -208,4 +208,4 @@ Once you've established your structure:
 
 You don't need a complex system to get started. Focus on creating a structure that's practical for your business and can evolve as your needs change.
 
-Consider discussing your document management approach, security concerns, and information-sharing needs with your TechAlliance advisor.
+Consider discussing your document management approach, security concerns, and information-sharing needs with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/).
