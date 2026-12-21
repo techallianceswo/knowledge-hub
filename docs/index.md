@@ -8,8 +8,8 @@ We work alongside entrepreneurs at every stage of growth, helping them navigate 
 
 ## How we help you move forward
 
-- **Access practical guidance:** Gain perspective from experienced advisors who understand the challenges of building and growing a business.
-- **Build meaningful connections:** Connect with founders, industry experts, partners, and members of the technology community.
+- **Access practical guidance:** Gain perspective from experienced advisors who understand the challenges of building and growing a business -[click here to book a call with one of our advisors](https://www.techalliance.ca/book-a-call/).
+- **Build meaningful connections:** Connect with founders, industry experts, partners, and members of the technology community -[check our and other ecosystem partners' events](https://www.techalliance.ca/techalliance-events/).
 - **Explore growth opportunities:** Discover relevant initiatives, relationships, and opportunities that support your business goals.
 - **Grow with your community:** Learn from other entrepreneurs, share experiences, and build relationships that support long-term success.
 
