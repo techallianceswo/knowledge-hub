@@ -107,7 +107,7 @@ Introduce yourself and explain that you're learning about how people experience 
 
 Let the participant know there are no right or wrong answers.
 
-If you'd like to record the conversation, ask for permission first and explain how the recording will be used and stored.
+If you'd like to record the conversation (which is highly recommended), ask for permission first and explain how the recording will be used and stored.
 
 ### 4. Listen more than you speak
 
