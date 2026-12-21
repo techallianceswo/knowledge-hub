@@ -14,7 +14,7 @@ The goal is to move beyond assumptions and understand the problem from the custo
 
 At this stage, you're not trying to convince people to buy your product or approve your idea. You're trying to learn whether the problem is real, who experiences it, and how important it is to them.
 
-==**Customer discovery is about validating the problem, not selling the solution.**==
+> **Customer discovery is about validating the problem, not selling the solution.**
 
 ## Why customer discovery matters
 
