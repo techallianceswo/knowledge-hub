@@ -55,6 +55,8 @@ These questions encourage people to share specific experiences rather than specu
 
 > **What customers have done is generally more useful evidence than what they say they might do.**
 
+Also, keep the potential biases in such a conversation in perspective, **from both the potential clients and you**!
+
 ## Who should you interview?
 
 Start with people who match the potential customer segments you've identified.
@@ -178,7 +180,7 @@ Adapt them to the problem you're investigating and the customer segment you're s
 - Is there someone else you think I should speak with?
 - Would you be comfortable if I contacted you with additional questions?
 
-You don't need to ask every question in every interview.
+You don't need to ask every question in every interview, but it's a good idea to maintain a structured baseline so you can compare answers and run a deeper analysis.
 
 Focus on understanding the participant's experiences and follow up when their answers reveal something important.
 
@@ -245,6 +247,8 @@ Use the summary to refine your understanding of the customer segment and the pro
 
 If the findings are inconsistent, you may need to speak with more people or reconsider whether you're interviewing the right customer group.
 
+> **ALWAYS keep in mind that your objective SHOULDN'T be to validate your business idea, but to understand more about and validate _the problem_!**
+
 ## Tech support
 
 ### [Google Forms](https://forms.google.com/)
@@ -256,6 +260,8 @@ For example, you can use a short form to confirm whether someone fits the custom
 Forms can also help organize contact preferences and scheduling information.
 
 Keep the form brief. A questionnaire shouldn't replace the deeper conversations needed for customer discovery.
+
+==Always prefer live interviews (either in person or virtual) whenever it's possible!==
 
 ### [Calendly](https://calendly.com/)
 
@@ -303,6 +309,8 @@ Avoid sharing identifiable participant information, confidential business detail
 
 ### [Kromatic - Customer discovery interviews: A founder's how-to guide](https://kromatic.com/real-startup-book/1-generative-market-research/customer-discovery-interviews/)
 
+### [Wikipedia - List of cognitive biases](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
+
 ## Put it into practice
 
 Conduct your first round of customer discovery interviews.
@@ -344,8 +352,8 @@ Once you've completed your initial interviews, summarize your findings.
 
 Don't worry if your findings challenge your original idea.
 
-The purpose of customer discovery is to learn what matters to potential customers, not to prove that your first assumption was correct.
+> The purpose of customer discovery is to learn what matters to potential customers, not to prove that your first assumption was correct.
 
-Consider reviewing your interview findings with your TechAlliance advisor to decide what to investigate next.
+Consider reviewing your interview findings with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) to decide what to investigate next.
 
 As you build confidence that a meaningful problem exists, you'll be better prepared to explore and eventually validate a solution.
