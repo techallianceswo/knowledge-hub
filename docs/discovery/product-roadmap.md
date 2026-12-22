@@ -38,7 +38,7 @@ Subject-matter experts may have also identified technical limitations, industry 
 
 Organize these findings into a list of customer problems, needs, and opportunities.
 
-**Focus on the underlying problem rather than immediately deciding which feature to build.**
+> **Focus on the underlying problem rather than immediately deciding which feature to build.**
 
 For example, a customer might say they need an automated reporting dashboard.
 
@@ -68,7 +68,7 @@ You don't need a complex scoring system.
 
 Start by identifying which problems appear most important and which assumptions still need to be investigated.
 
-Avoid treating one person's feature request as proof that a particular solution should become a priority.
+Avoid treating a single person's feature request as proof that a particular solution should be a priority, and consider the research you've done on potential customer segments.
 
 ## Think about outcomes, not just deliverables
 
@@ -108,7 +108,7 @@ These discoveries may require you to change your roadmap.
 
 That's part of the process.
 
-**A roadmap isn't a promise to build everything you've listed. It's a tool for making informed decisions as you learn.**
+> **A roadmap isn't a promise to build everything you've listed. It's a tool for making informed decisions as you learn.**
 
 At the Discovery stage, focus on clarity and priorities rather than detailed timelines.
 
@@ -179,6 +179,45 @@ As you move into the Validation stage, you can expand the tree to include possib
 
 This approach can help you avoid becoming attached to one idea before exploring alternatives.
 
+### MoSCoW prioritization method
+
+The MoSCoW method is a prioritization technique that helps you determine which requirements are essential, which are important, and which can be postponed or excluded from the current scope of your product.
+
+It organizes requirements into four categories:
+
+| Category | Description |
+| --- | --- |
+| **Must have** | Essential requirements. Without them, the solution would not adequately address the core customer problem or meet critical requirements. |
+| **Should have** | Important requirements that would provide significant value but aren't essential to the initial solution. |
+| **Could have** | Desirable requirements that could enhance the solution if sufficient time and resources are available. |
+| **Won't have (this time)** | Requirements that are intentionally excluded from the current scope but may be reconsidered in the future. |
+
+For example, consider a solution intended to help businesses reduce the time they spend preparing reports.
+
+| Priority | Customer requirement |
+| --- | --- |
+| Must have | Reduce the manual effort required to consolidate information from multiple sources. |
+| Should have | Allow multiple team members to access and review reports. |
+| Could have | Allow customers to customize the visual presentation of reports. |
+| Won't have (this time) | Provide predictive analytics and advanced forecasting capabilities. |
+
+When assigning priorities, consider:
+
+- Evidence gathered through customer discovery and SME interviews.
+- The importance of each requirement to your target customers.
+- Its contribution to the desired customer outcome.
+- Technical, financial, and regulatory considerations.
+- Dependencies between requirements.
+- The consequences of excluding or postponing a requirement.
+
+Avoid categorizing every requirement as a "Must have." Doing so defeats the purpose of prioritization and may lead to unnecessary product complexity.
+
+At the Discovery stage, use MoSCoW to establish preliminary priorities based on what you've learned, without committing to how each requirement will be addressed.
+
+As you move into the Validation stage, revisit these priorities to help define the scope of your minimum viable product (MVP) or pilot.
+
+Review and adjust your classifications as new customer evidence becomes available.
+
 ### Roadmap review
 
 Your roadmap should change as your understanding of the customer improves.
@@ -217,6 +256,38 @@ For example, create one area for interview findings, another for customer proble
 This allows you to connect the evidence you've collected to the decisions you're making.
 
 Review Miro's available templates, features, and sharing settings to choose an approach that fits your needs.
+
+### [Notion](https://www.notion.com/)
+
+Notion allows you to organize customer research, product requirements, ideas, and roadmap priorities within a shared workspace.
+
+Use databases, custom properties, and different views to categorize requirements using the MoSCoW method, create a Now, Next, Later roadmap, and connect roadmap items with supporting customer discovery findings.
+
+### [Trello](https://trello.com/)
+
+Trello provides a visual, card-based approach to organizing and prioritizing product requirements.
+
+Create lists representing different roadmap stages or MoSCoW priority categories, and use individual cards to document customer needs, supporting evidence, and dependencies.
+
+Move cards between lists as your understanding of customer requirements and product priorities evolves.
+
+### [monday.com](https://monday.com/)
+
+monday.com provides customizable work management boards that can help you organize product requirements, establish priorities, and coordinate product planning activities.
+
+Use boards, status columns, and labels to categorize requirements and maintain a visual representation of your product roadmap.
+
+### [Airtable](https://www.airtable.com/)
+
+Airtable combines spreadsheet-like functionality with relational databases, allowing you to establish connections between customer segments, interview findings, identified problems, product requirements, and roadmap priorities.
+
+This can help you maintain traceability between customer discovery findings and product decisions.
+
+### [Jira Product Discovery](https://www.atlassian.com/software/jira/product-discovery)
+
+Jira Product Discovery helps product teams capture ideas, organize supporting evidence, evaluate opportunities, and communicate product priorities through customizable roadmap views.
+
+Its integration with Jira can help maintain continuity between product discovery, validation, and development activities.
 
 ## Reference sources
 
@@ -268,7 +339,7 @@ Your first roadmap doesn't need to be detailed or permanent.
 
 It should help you organize what you've learned, communicate your priorities, and decide where to focus your attention.
 
-Consider reviewing your roadmap with your TechAlliance advisor to discuss your priorities, assumptions, and next steps.
+Consider reviewing your roadmap with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) to discuss your priorities, assumptions, and next steps.
 
 As you move into the Validation stage, you'll use your roadmap to guide the development and testing of potential solutions.
 
