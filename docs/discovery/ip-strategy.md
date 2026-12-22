@@ -273,6 +273,10 @@ For important branding decisions, consider obtaining a professional trademark cl
 
 ### [TechAlliance Masterclass - Protecting IP Trademark Protecting Your Brand](https://www.youtube.com/watch?v=tn9ioKvUuJA)
 
+### [IPON - Foundations of IP Strategy](https://learn.ip-ontario.ca/)
+
+### [IPON - IPON's IP Toolkit](https://ip-ontario.ca/ip-toolkit)
+
 ## Put it into practice
 
 Create an initial IP inventory and identify potential risks related to your business idea.
@@ -306,7 +310,7 @@ The goal is to develop a clearer understanding of your IP position and identify 
 
 Summarize your findings and identify the questions you need to resolve.
 
-Consider reviewing your initial IP strategy with your TechAlliance advisor and seeking advice from a qualified IP lawyer, patent agent, or trademark agent where appropriate.
+Consider reviewing your initial IP strategy with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) and seeking advice from a qualified IP lawyer, patent agent, or trademark agent where appropriate.
 
 **Remember:** The purpose of this exercise is to identify and manage potential IP risks, not to provide legal clearance.
 
