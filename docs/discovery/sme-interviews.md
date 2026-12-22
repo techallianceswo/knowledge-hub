@@ -32,9 +32,9 @@ SME interviews can help you:
 - **Identify opportunities:** Explore gaps, changes, or emerging needs that may deserve further investigation.
 - **Build connections:** Meet people who may introduce you to additional experts, industry contacts, or potential customers.
 
-You don't need to become an expert in every area of your business.
-
-The goal is to learn enough to make better decisions, recognize important risks, and identify where additional research or specialized advice may be needed.
+> You don't need to become an expert in every area of your business.
+>
+> The goal is to learn enough from other people's experiences to make better decisions, recognize important risks, and identify where additional research or specialized advice may be needed.
 
 ## SME interviews are not a replacement for customer discovery
 
@@ -53,7 +53,7 @@ For example, an expert might explain why a particular process is inefficient acr
 
 Customer interviews can help you understand whether the people performing that process recognize the inefficiency as a significant problem and what they're doing about it.
 
-**Use expert insights to inform your research, not to replace direct evidence from potential customers.**
+> **Use expert insights to inform your research, not to replace direct evidence from potential customers.**
 
 ## Who should you interview?
 
@@ -61,7 +61,7 @@ The most relevant experts will depend on your business idea and the questions yo
 
 Consider speaking with:
 
-- **Industry professionals:** People with experience working in the market you want to enter.
+- **Industry professionals:** People with experience working in the market you want to enter -and yes, that might include potential competitors.
 - **Technical specialists:** Professionals who understand the technologies, systems, or processes involved in your idea.
 - **Researchers and academics:** People studying relevant scientific, technical, economic, or social topics.
 - **Regulatory and compliance specialists:** Professionals familiar with applicable laws, standards, or industry requirements.
@@ -71,7 +71,7 @@ Consider speaking with:
 
 You may find relevant experts through professional associations, universities, research institutions, industry events, LinkedIn, and introductions from your existing network.
 
-Consider asking your TechAlliance advisor whether they can help you identify relevant expertise or connections.
+Consider asking your [TechAlliance advisor](https://www.techalliance.ca/book-a-call/) whether they can help you identify relevant expertise or connections.
 
 Start with the knowledge gaps that matter most to your business rather than trying to interview every possible type of expert.
 
@@ -141,6 +141,8 @@ Review your notes soon after the conversation.
 Record important insights, examples, recommended resources, and questions that need further investigation.
 
 Distinguish between established facts, the expert's professional opinions, and your own interpretations.
+
+> And just like in customer discovery interviews, **leave your own biases behind**. Those conversations shouldn't serve to confirm your beliefs.
 
 ## Business tools
 
@@ -277,8 +279,6 @@ Store your notes securely and limit access when they contain confidential or sen
 
 ### [Velocity Partners - How to get the most out of SME interviews](https://velocitypartners.com/blog/how-to-get-the-most-out-of-sme-interviews/)
 
-This article focuses on interviewing subject-matter experts for B2B content development. Its guidance on preparation, thoughtful questions, active listening, and following up on interesting insights can also help founders conduct more useful expert interviews.
-
 ## Put it into practice
 
 **Optional but highly recommended:** Conduct one or two SME interviews to strengthen your understanding of the problem, industry, or market you're exploring.
@@ -315,7 +315,7 @@ Then:
 
 Summarize the most useful findings and identify any next steps.
 
-Consider sharing your insights with your TechAlliance advisor to discuss how they relate to your business idea and customer research.
+Consider sharing your insights with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) to discuss how they relate to your business idea and customer research.
 
 **Remember:** Expert interviews can strengthen your understanding of the market, but they don't replace speaking directly with potential customers.
 
