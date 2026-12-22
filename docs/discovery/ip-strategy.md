@@ -31,9 +31,9 @@ Some common examples include:
 
 
 - **Patents:** Can protect qualifying inventions, including certain products, processes, and technological improvements. Examples include:
-  - A new medical device that uses an innovative mechanism to monitor a patient's health.
-  - A novel manufacturing process that reduces material waste.
-  - A new battery technology that improves energy storage efficiency.
+    - A new medical device that uses an innovative mechanism to monitor a patient's health.
+    - A novel manufacturing process that reduces material waste.
+    - A new battery technology that improves energy storage efficiency.
 
 - **Trademarks:** Help distinguish your goods or services from those of other businesses. They can include names, logos, and other identifying signs. Examples include:
   - A distinctive company name used to identify your business's products or services.
