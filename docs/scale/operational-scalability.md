@@ -1074,12 +1074,6 @@ Your roadmap should reflect your company's actual priorities, resources, depende
 
 ## Tech support
 
-### [Microsoft Visio](https://www.microsoft.com/microsoft-365/visio/flowchart-software)
-
-Visio provides tools for developing process maps, flowcharts, organizational diagrams, and other visual representations of business activities.
-
-Use it to document existing processes, investigate operational constraints, and design improved workflows.
-
 ### [Lucidchart](https://www.lucidchart.com/)
 
 Lucidchart provides collaborative diagramming tools that can support process mapping, value stream mapping, system architecture documentation, and operational planning.
@@ -1122,12 +1116,6 @@ It may be relevant for businesses requiring greater flexibility or control over 
 
 Self-hosting also introduces responsibilities related to infrastructure, security, maintenance, and reliability.
 
-### [Microsoft SharePoint](https://www.microsoft.com/microsoft-365/sharepoint/collaboration)
-
-SharePoint can help your business organize operational documentation, standard operating procedures, policies, and other shared information.
-
-Establish appropriate access permissions, document ownership, and review practices.
-
 ### [Confluence](https://www.atlassian.com/software/confluence)
 
 Confluence provides a collaborative environment for documenting processes, technical information, operational procedures, and organizational knowledge.
@@ -1137,12 +1125,6 @@ Confluence provides a collaborative environment for documenting processes, techn
 Odoo provides integrated business applications covering areas such as accounting, inventory, manufacturing, procurement, sales, and other operational activities.
 
 Its modular approach may be relevant for businesses looking to consolidate selected activities within an integrated environment.
-
-### [Microsoft Dynamics 365 Business Central](https://www.microsoft.com/dynamics-365/products/business-central)
-
-Business Central is an enterprise resource planning platform designed to support business activities such as financial management, purchasing, inventory, sales, and operations.
-
-Evaluate its implementation requirements and suitability for your business before introducing an ERP system.
 
 ### [Katana](https://katanamrp.com/)
 
@@ -1379,6 +1361,6 @@ Before implementing your operational scalability plan, consider:
 - Are we prepared to respond to operational disruptions?
 - Can we measure the impact of our improvement initiatives?
 
-Consider reviewing your operational scalability plan with your TechAlliance advisor to challenge your assumptions, evaluate your priorities, and explore technologies, methodologies, and resources that could support your business.
+Consider reviewing your operational scalability plan with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) to challenge your assumptions, evaluate your priorities, and explore technologies, methodologies, and resources that could support your business.
 
 Continue revisiting your operational requirements as your growth strategy, customer demand, and business environment evolve.
