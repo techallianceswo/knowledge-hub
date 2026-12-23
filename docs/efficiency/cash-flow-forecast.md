@@ -21,7 +21,7 @@ A cash flow forecast can help you answer questions such as:
 - When might we run short of cash?
 - How much additional funding might we need, and when?
 
-**A business can generate revenue and still run out of cash.**
+> **A business can generate revenue and still run out of cash.**
 
 For example, imagine your company signs a $20,000 contract in January, but the customer won't pay until March.
 
@@ -51,11 +51,11 @@ Depending on your accounting method, you may recognize the revenue before March.
 
 Similarly, you might purchase equipment in one month even though its cost is recognized over a longer period in your financial statements.
 
-**Your cash flow forecast focuses on when money is actually received or paid.**
+> **Your cash flow forecast focuses on when money is actually received or paid.**
 
 It isn't a replacement for bookkeeping, an income statement, or other financial reports.
 
-It's a planning tool that helps you understand your future cash position.
+It's a planning tool that helps you understand your future cash position and helps you calculate one of the main metrics for your startup: **your burn rate**.
 
 ## Start with the information you've already collected
 
@@ -470,12 +470,6 @@ The template covers a two-year period and can be useful for both financial plann
 
 Use your Sales Assets and Process and Ops & HR plans to populate the relevant assumptions.
 
-### [Futurpreneur cash flow template tutorial](https://futurpreneur.ca/en/resource/cash-flow-template-tutorial/)
-
-Futurpreneur also provides a video tutorial explaining how to complete its cash flow template.
-
-Follow the tutorial while building your own forecast if you need additional guidance.
-
 ### Cash flow assumptions tracker
 
 Before entering numbers into your forecast, document the assumptions behind them.
@@ -590,13 +584,7 @@ It may be useful for maintaining the financial records that inform your cash flo
 
 ### [Fiscallion - Cash flow forecasting for startups: A CFO-level guide to runway, burn, and decision timing](https://www.fiscallion.io/blog/cash-flow-forecasting)
 
-### [Futurpreneur - Cash Flow Template](https://futurpreneur.ca/en/resource/cash-flow-template/)
-
 ### [Futurpreneur - Cash Flow Template Tutorial](https://futurpreneur.ca/en/resource/cash-flow-template-tutorial/)
-
-A step-by-step video tutorial explaining how to complete Futurpreneur's cash flow template.
-
-Use it alongside the spreadsheet to understand the required inputs and build your initial forecast.
 
 ## Put it into practice
 
@@ -636,7 +624,7 @@ Then:
 - Do I know when I may need additional capital?
 - Have I established a process for updating my forecast?
 
-Consider reviewing your forecast with your TechAlliance advisor and, where appropriate, an accountant or financial professional.
+Consider reviewing your forecast with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) and, where appropriate, an accountant or financial professional.
 
 ### Prepare for funding analysis
 
