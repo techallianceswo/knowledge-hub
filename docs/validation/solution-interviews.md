@@ -434,15 +434,17 @@ Google Sheets can help you organize interview notes, track task completion, comp
 
 Use a consistent observation template so you can compare results across participants.
 
-### [ChatGPT](https://chatgpt.com/)
+### [ChatGPT](https://chatgpt.com/) / [Claude](https://claude.ai/) / [DeepSeek](https://www.deepseek.com/) / [Augure](https://augureai.ca)[1]
 
-ChatGPT can help you organize anonymized interview notes, identify recurring themes, and summarize potential improvements to your MVP or pilot.
+They can help you organize anonymized interview notes, identify recurring themes, and summarize potential improvements to your MVP or pilot.
 
 You can also use it to review your interview questions for leading language or unclear wording.
 
 Review AI-generated summaries against your original observations before making product decisions.
 
 Avoid uploading identifiable customer information, confidential business details, or recordings without appropriate consent and safeguards.
+
+[1]: Augure is the only fully Canadian option from this list
 
 ## Reference sources
 
