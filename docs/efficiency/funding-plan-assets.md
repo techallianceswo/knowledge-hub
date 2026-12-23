@@ -28,7 +28,7 @@ You don't necessarily need to prepare every document on this list.
 
 The materials you need will depend on the funding opportunities you're pursuing, your company's stage, and the requirements of potential funders.
 
-**The goal is to communicate your business opportunity clearly, support your claims with evidence, and demonstrate that you have a realistic plan for using the capital.**
+> **The goal is to communicate your business opportunity clearly, support your claims with evidence, and demonstrate that you have a realistic plan for using the capital.**
 
 ## Build on the work you've already completed
 
@@ -61,7 +61,7 @@ Some of your earlier assumptions may have changed as you've learned more about y
 
 Update them where necessary so your funding materials reflect your current understanding.
 
-**Your funding materials should tell one consistent story about your business, supported by the work you've already completed.**
+> **Your funding materials should tell one consistent story about your business, supported by the work you've already completed.**
 
 ## Understand what different funders want to know
 
@@ -227,6 +227,55 @@ For each milestone, identify the expected timing, resources required, and how yo
 Your milestones should connect directly to your use-of-funds plan.
 
 This helps potential funders understand not only what you're spending money on, but what that investment could help your company achieve.
+
+### Data room
+
+During the Idea stage, you were introduced to the concept of a [Data Room](https://techallianceswo.github.io/knowledge-hub/idea/data-room/) as a centralized and secure repository for your company's knowledge, documents, and business information.
+
+As you prepare to pursue funding opportunities, revisit your data room and organize the information that potential investors, lenders, and other funding organizations may need to evaluate your business.
+
+A funding or due diligence data room provides a structured and secure environment where authorized external parties can access relevant company information and supporting documentation.
+
+Having a well-organized data room can help you:
+
+- Demonstrate your company's preparedness and professionalism.
+- Support the claims made in your funding materials.
+- Provide potential funders with consistent and up-to-date information.
+- Respond efficiently to information requests.
+- Reduce unnecessary delays during due diligence.
+- Maintain control over confidential and commercially sensitive information.
+
+Your funding data room may include several categories of information:
+
+| Category | Examples |
+| --- | --- |
+| Corporate and legal | Incorporation documents, shareholder agreements, capitalization table (cap table), and existing financing agreements. |
+| Financial | Historical financial statements, financial projections, cash flow forecasts, and funding requirements. |
+| Market and commercial | Market research, customer validation, sales performance, customer agreements, and commercial traction. |
+| Product and technology | Product roadmap, technical documentation, pilot results, intellectual property, and regulatory information. |
+| Team and operations | Organizational structure, team profiles, operational plans, and hiring requirements. |
+| Funding | Investment pitch deck, business plan, use-of-funds plan, and proposed business milestones. |
+
+The information required will depend on your company's stage, business model, funding strategy, and the requirements of the potential funder.
+
+Your internal data room and your funding data room don't necessarily need to contain the same information. Consider creating a dedicated external-facing data room or a controlled-access area within your existing document management system.
+
+When preparing your funding data room:
+
+- Establish a clear and intuitive folder structure.
+- Use consistent file naming and version control practices.
+- Ensure documents are accurate, complete, and up to date.
+- Assign responsibility for maintaining the information.
+- Establish appropriate access permissions.
+- Share information progressively as funding conversations advance.
+- Review confidentiality, privacy, and contractual obligations before sharing sensitive documents.
+- Monitor and revoke external access when appropriate.
+
+Avoid providing unrestricted access to your company's internal knowledge repository. Different funders may require different levels of information, and not every document needs to be disclosed during initial funding conversations.
+
+Prepare your data room before actively pursuing funding opportunities rather than waiting until a potential funder requests supporting documentation.
+
+Refer to the [Organize your due diligence materials](#organize-your-due-diligence-materials) section below for a more detailed overview of the documentation you may need to prepare.
 
 ## Create an investment-focused pitch deck
 
@@ -850,7 +899,7 @@ Use appropriate access permissions and maintain current versions of important do
 
 Seek legal advice when determining what sensitive information should be disclosed and under what conditions.
 
-**A well-organized data room should make it easier to respond to legitimate funding requests without having to search for documents or recreate information.**
+> **A well-organized data room should make it easier to respond to legitimate funding requests without having to search for documents or recreate information.**
 
 ## Build your funding opportunity pipeline
 
@@ -951,7 +1000,7 @@ However, don't automatically change your business strategy based on every piece 
 
 Consider whether the feedback identifies a genuine weakness, a communication issue, or simply a difference between your company and the funder's priorities.
 
-**Funding conversations can provide valuable insights into your business, even when they don't result in funding.**
+> **Funding conversations can provide valuable insights into your business, even when they don't result in funding.**
 
 ## Business tools
 
@@ -1178,15 +1227,17 @@ Loom can help you record short product demonstrations or practise your investmen
 
 Review your recordings to identify areas where your explanation could be clearer or more concise.
 
-### [ChatGPT](https://chatgpt.com/)
+### [ChatGPT](https://chatgpt.com/) / [Claude](https://claude.ai/) / [DeepSeek](https://www.deepseek.com/) / [Augure](https://augureai.ca)[1]
 
-ChatGPT can help you organize funding materials, develop pitch deck outlines, review messaging, identify potential gaps, and practise responding to investor questions.
+They can help you organize funding materials, develop pitch deck outlines, review messaging, identify potential gaps, and practise responding to investor questions.
 
 Use information you've already collected throughout your business development activities.
 
 Review all AI-generated content for accuracy.
 
 Don't upload confidential company, customer, employee, or financial information unless you've confirmed that the tool and its data handling settings are appropriate.
+
+[1]: Augure is the only fully Canadian option from this list
 
 #### Suggested AI prompt: Review your investment pitch deck
 
@@ -1302,41 +1353,17 @@ Always confirm eligibility and application requirements directly with the organi
 
 ### [Y Combinator - How to build your seed round pitch deck](https://www.ycombinator.com/library/2u-how-to-build-your-seed-round-pitch-deck)
 
-A practical framework for preparing an early-stage investment presentation.
-
-Explore how to communicate your business opportunity, customer problem, solution, market, traction, business model, team, and funding requirements clearly and concisely.
-
 ### [Y Combinator - A guide to seed fundraising](https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising)
-
-An introduction to early-stage equity fundraising, including preparing materials, communicating with investors, and navigating the fundraising process.
-
-Use it to understand the activities involved in pursuing startup investment.
-
-The resource is primarily written for venture-oriented startups. Adapt its recommendations to your company's financing strategy and jurisdiction.
 
 ### [BDC - How to prepare a winning business loan proposal](https://www.bdc.ca/en/articles-tools/money-finance/get-financing/how-write-proposal-business-loan)
 
-A Canadian resource on preparing a commercial loan proposal, including the business plan, financial projections, management experience, operational capacity, and supporting documentation.
-
-Useful for founders considering debt financing.
-
 ### [BDC - Business loan checklist](https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/business-loan-checklist)
-
-A downloadable checklist designed to help entrepreneurs prepare for business loan applications and evaluate financing opportunities.
-
-Use it to identify additional documentation that may be required when approaching lenders.
 
 ### [BDC - What's the difference between lenders and investors?](https://www.bdc.ca/en/articles-tools/blog/what-difference-between-lenders-and-investors)
 
-An overview of how lenders and investors evaluate businesses differently.
-
-Use it to understand why funding materials should be adapted to the financing audience while maintaining consistent financial information.
-
 ### [Government of Canada - Find benefits and financial support](https://www.canada.ca/en/services/benefits/benefits-financial-support.html)
 
-A starting point for exploring government funding and business support programs.
-
-Use the available funding discovery tools to identify opportunities relevant to your company and proposed activities.
+### [Guy Kawasaki - The only 10 slides you need in a pitch](https://guykawasaki.com/the-only-10-slides-you-need-in-your-pitch/)
 
 ## Put it into practice
 
@@ -1420,9 +1447,9 @@ Your final funding readiness package may include:
 
 Prepare the packages relevant to your funding strategy rather than treating every document as mandatory.
 
-Consider reviewing your funding materials and opportunity pipeline with your TechAlliance advisor before approaching potential funders.
+Consider reviewing your funding materials and opportunity pipeline with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) before approaching potential funders.
 
-Seek qualified legal, accounting, or financial advice when reviewing financing agreements, investment terms, or other significant financial commitments.
+> **Seek qualified legal, accounting, or financial advice when reviewing financing agreements, investment terms, or other significant financial commitments.**
 
 **Remember:** A well-designed pitch deck cannot compensate for an unclear business model, unsupported financial projections, or a lack of customer understanding.
 
