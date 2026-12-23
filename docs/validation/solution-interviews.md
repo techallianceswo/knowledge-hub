@@ -8,7 +8,7 @@ Now it's time to see how potential customers respond to your solution.
 
 A **solution interview** is a structured conversation where you introduce your MVP or pilot to a potential customer, let them experience its core functionality or service, and learn whether it addresses their needs.
 
-Unlike customer discovery interviews, which focus on understanding the problem, solution interviews focus on evaluating your proposed solution.
+**Unlike customer discovery interviews**, which focus on understanding the problem, solution interviews focus on evaluating your proposed solution.
 
 The goal is to understand:
 
@@ -23,7 +23,7 @@ Whenever possible, let participants interact with your actual MVP or experience 
 
 Observe what they do, where they encounter difficulties, and what questions they ask.
 
-**Don't just ask customers whether they like your solution. Give them an opportunity to use it and learn from their behaviour.**
+> **Don't just ask customers whether they like your solution. Give them an opportunity to use it and learn from their behaviour.**
 
 ## Start with a clear learning objective
 
@@ -141,7 +141,7 @@ If they say, "I wouldn't use this feature," ask:
 
 "Can you tell me what makes it less relevant to your needs?"
 
-**Focus on understanding why customers respond the way they do, not convincing them that your approach is correct.**
+> **Focus on understanding why customers respond the way they do, not convincing them that your approach is correct.**
 
 ## Explore whether the solution delivers value
 
@@ -205,7 +205,7 @@ Stronger signals may include:
 
 The significance of each action depends on your business model and the circumstances.
 
-**Your goal is to understand what customers are willing to do, not just what they say they might do.**
+> **Your goal is to understand what customers are willing to do, not just what they say they might do.**
 
 ## Use what you learn to improve your MVP or pilot
 
