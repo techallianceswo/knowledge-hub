@@ -26,7 +26,9 @@ Your funding analysis should help you answer:
 - What are the costs, risks, and obligations of each option?
 - How will today's financing decisions affect our future opportunities?
 
-**The goal isn't to raise as much money as possible. It's to secure the resources your business needs under terms that support its long-term success.**
+> **The goal isn't to raise as much money as possible. It's to secure the resources your business needs under terms that support its long-term success.**
+>
+> **Remember that each new funding round means giving out more equity or acquiring more debt.**
 
 ## Build your funding analysis on everything you've learned
 
@@ -90,7 +92,7 @@ Your sales process, Ops & HR plan, and cash flow forecast help you estimate:
 
 These plans should form the foundation of your funding requirements.
 
-**Your funding analysis connects the opportunity you've identified, the evidence you've gathered, and the business you're preparing to build.**
+> **Your funding analysis connects the opportunity you've identified, the evidence you've gathered, and the business you're preparing to build.**
 
 ## Determine whether you need external funding
 
@@ -114,7 +116,7 @@ A company developing capital-intensive technology may need substantial funding b
 
 Neither approach is automatically better.
 
-**Funding should support a clear business need or opportunity, not become a goal on its own.**
+> **Funding should support a clear business need or opportunity, not become a goal on its own.**
 
 ## Calculate how much funding you need
 
@@ -216,7 +218,7 @@ For each milestone, estimate:
 
 Your funding plan should explain how the capital supports these activities.
 
-**A strong funding strategy connects money to measurable progress, rather than treating financing as an end in itself.**
+> **A strong funding strategy connects money to measurable progress, rather than treating financing as an end in itself.**
 
 ## Understand the main funding methods
 
@@ -622,7 +624,7 @@ Ask yourself:
 - What happens if we don't reach our planned milestones?
 - What would a successful outcome look like for both the founders and funders?
 
-**A good funding decision supports the business you want to build, not just the expenses you need to pay today.**
+> **A good funding decision supports the business you want to build, not just the expenses you need to pay today.**
 
 ## Prepare for funding conversations
 
@@ -807,27 +809,11 @@ Focus on clear, accurate information rather than presentation design alone.
 
 ### [Carta - Startup fundraising: A guide to raising capital](https://carta.com/learn/startups/fundraising/)
 
-A comprehensive introduction to startup fundraising, including bootstrapping, debt, equity, investor types, funding stages, fundraising preparation, and ownership considerations.
-
-Use it to understand how financing decisions relate to your company's growth plans and long-term ownership structure.
-
 ### [RBCx - Startup investment vehicles: Equity, SAFEs & debt](https://www.rbcx.com/ideas/startup-insights/startup-investment-vehicles/)
-
-A Canadian-focused overview of common startup investment structures, including priced equity, conventional and venture debt, convertible notes, and SAFEs.
-
-Use it to understand how these instruments differ and what founders should consider before choosing a financing structure.
 
 ### [RBCx - Simple Agreements for Future Equity: Tips for early-stage startups](https://www.rbcx.com/ideas/startup-insights/safes-and-convertible-notes-expert-tips-for-early-stage-startup-founders/)
 
-A closer look at SAFE financing, including how agreements work, the difference between pre-money and post-money structures, and risks related to dilution and conversion terms.
-
-Useful for founders considering early-stage investment through SAFEs.
-
 ### [Carta - Types of investors and roles for startups](https://carta.com/learn/startups/fundraising/investors/)
-
-An overview of different sources of startup investment, including friends and family, angel investors, venture capital, accelerators, and crowdfunding.
-
-The resource also discusses alternatives such as bootstrapping and debt financing.
 
 ### [BDC - Is it time to bring an investor into your business?](https://www.bdc.ca/en/articles-tools/money-finance/get-financing/time-to-bring-investor-into-your-business)
 
@@ -869,7 +855,7 @@ Then:
 - Does our strategy support the kind of company we want to build?
 - Have we identified where legal, accounting, or financial advice is needed?
 
-Consider discussing your analysis with your TechAlliance advisor before committing to a financing strategy.
+Consider discussing your analysis with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) before committing to a financing strategy.
 
 For significant debt, equity, SAFE, or convertible note transactions, seek advice from qualified legal and financial professionals.
 
