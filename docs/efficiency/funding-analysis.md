@@ -857,7 +857,7 @@ Then:
 
 Consider discussing your analysis with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) before committing to a financing strategy.
 
-For significant debt, equity, SAFE, or convertible note transactions, seek advice from qualified legal and financial professionals.
+> **For significant debt, equity, SAFE, or convertible note transactions, seek advice from qualified legal and financial professionals.**
 
 ### Prepare your funding analysis summary
 
