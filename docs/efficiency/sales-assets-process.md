@@ -11,7 +11,7 @@ During the Discovery stage, you developed a draft go-to-market (GTM) plan. Durin
 
 The Efficiency stage is where you use that evidence to establish more consistent business operations.
 
-**A sales process is a defined series of activities your business follows to identify potential customers, understand their needs, present an appropriate solution, and guide them toward a purchasing decision.**
+> **A sales process is a defined series of activities your business follows to identify potential customers, understand their needs, present an appropriate solution, and guide them toward a purchasing decision.**
 
 **Sales assets** are the materials and tools that support those activities, such as your website, product descriptions, sales presentations, proposals, and customer relationship management (CRM) system.
 
@@ -86,7 +86,7 @@ For B2C businesses, your customer profile may focus more on behaviours, needs, c
 
 Avoid defining your ICP so broadly that nearly everyone qualifies.
 
-A focused customer profile helps you prioritize opportunities and tailor your sales approach.
+A focused customer profile helps you prioritize opportunities, tailor your sales approach, and optimize resource use (such as capital).
 
 ### Identify who makes purchasing decisions
 
@@ -211,7 +211,7 @@ A sales deck can help structure conversations with potential customers, especial
 A useful presentation might cover:
 
 1. The customer problem
-2. The impact of leaving that problem unresolved
+2. The impact of leaving that problem unresolved (or the costs of continuing to use their current solution)
 3. Your proposed solution
 4. How the product or service works
 5. The benefits and outcomes
@@ -258,7 +258,7 @@ Depending on your business, you may also benefit from:
 
 Only use testimonials, performance claims, and customer examples that are genuine and approved for the intended use.
 
-**Prioritize the assets customers need to understand, evaluate, and purchase your offering. Add more materials as your sales process develops.**
+> **Prioritize the assets customers need to understand, evaluate, and purchase your offering. Add more materials as your sales process develops.**
 
 ## Choose how you'll reach potential customers
 
@@ -397,7 +397,7 @@ Keep information accurate and up to date.
 
 Limit access to appropriate team members and handle personal information according to applicable privacy requirements.
 
-A CRM is only useful when your team consistently records and uses the information.
+> **A CRM is only useful when your team consistently records and uses the information.**
 
 ## Document your process in a sales SOP
 
@@ -432,7 +432,7 @@ Review the SOP as your sales process evolves.
 
 Once your process is running, begin tracking how opportunities move through your funnel.
 
-Useful metrics include:
+Useful metrics might include:
 
 **Sales activity**
 
@@ -477,7 +477,7 @@ You may need to adjust your qualification criteria, presentation, offering, or c
 
 If many proposals are sent but few are accepted, investigate pricing, timing, decision-making requirements, or how well the proposal addresses customer needs.
 
-**Use sales data to identify where your process needs attention, then make focused improvements and measure the results.**
+> **Use sales data to identify where your process needs attention, then make focused improvements and measure the results.**
 
 ## Business tools
 
@@ -486,12 +486,6 @@ If many proposals are sent but few are accepted, investigate pricing, timing, de
 The Business Model Canvas helps you describe how your company creates, delivers, and captures value.
 
 Use it to review your customer segments, value proposition, channels, revenue streams, cost structure, and key resources before setting sales goals.
-
-### [Canvanizer](https://canvanizer.com/)
-
-Canvanizer provides an online workspace for completing business canvases, including business model and lean canvas formats.
-
-It can help you organize your business assumptions and identify operational considerations that affect your sales strategy.
 
 ### Ideal customer profile worksheet
 
@@ -701,7 +695,7 @@ Then:
 - Do we know which metrics will help us identify problems and opportunities?
 - Have we established a schedule for reviewing and improving the process?
 
-Consider reviewing your sales SOP and supporting materials with your TechAlliance advisor before expanding your outreach efforts or hiring sales staff.
+Consider reviewing your sales SOP and supporting materials with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) before expanding your outreach efforts or hiring sales staff.
 
 **Remember:** Your first sales process doesn't need to be perfect.
 
