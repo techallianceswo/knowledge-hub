@@ -21,7 +21,7 @@ The goal is to gather evidence that helps you decide whether to:
 - **Iterate:** Improve specific parts of your offering based on what you've learned.
 - **Pivot:** Make a meaningful change to your approach because important assumptions aren't holding up.
 
-**A successful test isn't necessarily one where everything works. It's one that helps you make a better-informed business decision.**
+> **A successful test isn't necessarily one where everything works. It's one that helps you make a better-informed business decision.**
 
 ## Start with a clear testing plan
 
@@ -225,7 +225,7 @@ For example, if you change your onboarding process halfway through a pilot, comp
 
 Don't assume that results collected under different conditions are directly comparable.
 
-**Improve the experience when needed, but keep a clear record of what was tested.**
+> **Improve the experience when needed, but keep a clear record of what was tested.**
 
 ## Recognize when it's time to pivot
 
@@ -456,7 +456,7 @@ Create a simple workflow for recording, prioritizing, assigning, and completing 
 
 Manage an MVP or pilot testing round from start to finish.
 
-**Your goal is to collect enough relevant evidence to make an informed decision about your solution and the next steps for your business.**
+> **Your goal is to collect enough relevant evidence to make an informed decision about your solution and the next steps for your business.**
 
 Start by reviewing your MVP/Pilot definition and solution interview findings.
 
@@ -496,10 +496,10 @@ Then:
 - Do the results support continuing, improving, or changing our approach?
 - What is the most important thing we need to test next?
 
-Consider reviewing your results with your TechAlliance advisor before committing significant resources to further development or growth.
+Consider reviewing your results with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) before committing significant resources to further development or growth.
 
-**Remember:** Validation isn't about proving that your original idea was right.
-
-It's about gathering evidence, learning from real customer behaviour, and making informed decisions about what to build, improve, or change.
+> **Remember:** Validation isn't about proving that your original idea was right.
+>
+> It's about gathering evidence, learning from real customer behaviour, and making informed decisions about what to build, improve, or change.
 
 The strongest outcome of an MVP or pilot is a clearer understanding of whether your solution creates meaningful customer value and what your business should do next.
