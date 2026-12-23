@@ -26,7 +26,7 @@ Your understanding of the market has improved, but you may not have validated yo
 
 The purpose of this exercise is to organize your assumptions, identify promising approaches, and prepare for the experiments you'll conduct as your business develops.
 
-**A good GTM draft gives you direction without committing you to a strategy that hasn't been tested.**
+> **A good GTM draft gives you direction without committing you to a strategy that hasn't been tested.**
 
 ## Build your plan around your customer research
 
@@ -48,7 +48,7 @@ Those insights could make partnerships and direct outreach more promising starti
 
 However, these are still assumptions until you've tested them.
 
-**Prioritize channels based on evidence about customer behaviour, not simply because they're popular.**
+> **Prioritize channels based on evidence about customer behaviour, not simply because they're popular.**
 
 ## Identify your initial target market
 
@@ -534,15 +534,9 @@ Keep the system simple enough that your team can maintain it consistently.
 
 ### [Moves the Needle - Understanding your customer doesn't mean giving them exactly what they ask for](https://www.movestheneedle.com/blog/understanding-your-customer-doesnt-mean-giving-them-exactly-what-they-ask-for)
 
-An introduction to the Customer Zoom Tool, including a practical exercise for identifying potential customers through distinctive traits and observable behaviours.
-
 ### [HubSpot - What is a Go-to-Market Strategy? GTM Plan Template + Examples](https://blog.hubspot.com/sales/gtm-strategy)
 
-A practical guide to developing a go-to-market strategy, including target customer identification, positioning, sales and marketing approaches, distribution, and planning templates.
-
 ### [Shopify - Go-To-Market Strategy: Template and 9 Steps](https://www.shopify.com/ca/blog/go-to-market-strategy)
-
-A step-by-step introduction to building a go-to-market strategy, covering customer research, competition, value propositions, pricing, promotion, distribution channels, and performance measurement.
 
 ### Previous Steps
 
@@ -589,6 +583,6 @@ Your GTM draft should be a working document.
 
 Review it as you test your solution, learn more about your customers, and gather evidence about which channels and messages are effective.
 
-Consider discussing your draft with your TechAlliance advisor to review your assumptions, priorities, and proposed experiments.
+Consider discussing your draft with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) to review your assumptions, priorities, and proposed experiments.
 
-**The goal of Discovery is to develop an informed direction. The next stage is about testing whether your proposed solution and approach can deliver value to real customers.**
+> **The goal of Discovery is to develop an informed direction. The next stage is about testing whether your proposed solution and approach can deliver value to real customers.**
