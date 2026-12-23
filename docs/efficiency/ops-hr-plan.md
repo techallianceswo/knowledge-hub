@@ -28,7 +28,7 @@ Your plan should help you:
 - Estimate the costs and timing of growth
 - Prepare reliable assumptions for cash flow forecasting and funding analysis
 
-**The goal isn't to build a large organization before you need one. It's to understand what your business needs today and what it will take to support the next stage of growth.**
+> **The goal isn't to build a large organization before you need one. It's to understand what your business needs today and what it will take to support the next stage of growth.**
 
 ## Define the service level you want to deliver
 
@@ -48,7 +48,7 @@ For example, depending on your offering, customers may expect:
 
 You don't need to promise the fastest response or highest level of service in your industry.
 
-You need to establish expectations that matter to customers and that your business can realistically meet.
+You need to establish expectations that matter to customers and that your business can realistically meet -keep in mind that most clients will get more upset over an unfulfilled promise rather than a slower delivery.
 
 Review your customer discovery findings, solution interviews, pilot results, and sales commitments.
 
@@ -176,7 +176,7 @@ You don't need a separate employee for every function.
 
 In an early-stage startup, one founder may handle several responsibilities.
 
-The important thing is to identify who is accountable for each activity.
+The important thing is to identify who is accountable for each activity, which is beneficial not only for operational planning but also for setting expectations and maintaining relationships among founders.
 
 For example:
 
@@ -438,6 +438,57 @@ Update the plan when your assumptions change.
 
 ## Business tools
 
+### [Service blueprint](https://miro.com/customer-journey-map/how-to-make-effective-service-blueprints/)
+
+A service blueprint is a visual mapping tool that connects the customer experience with the internal activities, people, systems, and resources required to deliver a product or service.
+
+While a customer journey map focuses primarily on the customer's experience, a service blueprint also illustrates what happens behind the scenes to make that experience possible.
+
+A service blueprint typically includes five layers:
+
+| Layer | Description |
+| --- | --- |
+| Physical and digital evidence | The tangible or digital elements customers encounter, such as websites, products, emails, invoices, and documentation. |
+| Customer actions | The activities and decisions customers make throughout their interaction with your business. |
+| Frontstage actions | Activities performed by your business that are visible to the customer, including interactions with employees and digital systems. |
+| Backstage actions | Internal activities that customers don't directly see but that contribute to delivering the product or service. |
+| Support processes | The systems, resources, suppliers, and internal processes that enable service delivery. |
+
+These layers are typically separated by three lines:
+
+- **Line of interaction:** Separates customer actions from direct interactions with your business.
+- **Line of visibility:** Separates activities visible to customers from those performed behind the scenes.
+- **Line of internal interaction:** Separates backstage activities from the supporting processes that enable them.
+
+For example, consider a technology company delivering a software solution to business customers.
+
+| Layer | Purchase | Onboarding | Product use | Customer support |
+| --- | --- | --- | --- | --- |
+| Physical and digital evidence | Proposal and agreement | Welcome email and training materials | Software interface and reports | Support portal and email |
+| Customer actions | Accept proposal | Provide information and attend training | Complete business activities using the software | Submit support request |
+| Frontstage actions | Confirm purchase | Conduct onboarding session | Provide access and guidance | Communicate with customer |
+| Backstage actions | Process agreement | Configure account and permissions | Monitor system performance | Investigate and resolve issue |
+| Support processes | CRM and billing systems | Implementation procedures | Cloud infrastructure and maintenance | Ticketing system and technical resources |
+
+Developing a service blueprint can help you:
+
+- Understand how different business functions contribute to customer value.
+- Identify dependencies between people, processes, and systems.
+- Identify unclear responsibilities and inefficient handovers.
+- Recognize potential bottlenecks and points of failure.
+- Identify opportunities for standardization and automation.
+- Determine the skills, employees, and resources required to operate.
+- Estimate the time and costs associated with service delivery.
+- Understand how increasing customer demand could affect your operations.
+
+Start by mapping how your business currently delivers its offering. Where processes haven't yet been established, document your proposed approach and identify assumptions that require validation.
+
+You can also include estimated activity durations, responsible team members, required resources, and potential risks within your blueprint.
+
+Use the resulting blueprint to inform your capacity planning, RACI matrix, operating procedures, staffing requirements, and financial forecasts.
+
+As your business grows, revisit your service blueprint to identify opportunities to improve operational efficiency without compromising the customer experience.
+
 ### Operations and capacity planning worksheet
 
 Use this worksheet to understand how your business currently delivers its offering.
@@ -589,6 +640,8 @@ Miro can help you visualize workflows, map responsibilities, identify bottleneck
 
 ### [TechAlliance Fireside Chats - The Importance of Operations](https://www.youtube.com/watch?v=96ccIroruzs)
 
+### [Miro - How to create a service blueprint, effectively](https://miro.com/customer-journey-map/how-to-make-effective-service-blueprints/)
+
 ## Put it into practice
 
 Create a practical Ops & HR plan that supports your current customers and prepares your business for growth.
@@ -627,7 +680,7 @@ Then:
 - Do we know which expenses are one-time and which are recurring?
 - Have we documented when those expenses are likely to occur?
 
-Consider reviewing your plan with your TechAlliance advisor, particularly if you're preparing to hire, expand operations, or seek funding.
+Consider reviewing your plan with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/), particularly if you're preparing to hire, expand operations, or seek funding.
 
 ### Prepare for cash flow and funding analysis
 
