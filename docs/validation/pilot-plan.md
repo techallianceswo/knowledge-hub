@@ -26,7 +26,7 @@ Your goal is to define:
 - **What participants will pay:** Whether the offer is free, discounted, or paid.
 - **What success looks like:** The evidence you'll collect to decide what to do next.
 
-**An MVP or pilot isn't about launching an unfinished version of everything you hope to build. It's about offering something focused enough to test, but useful enough to create real value.**
+> **An MVP or pilot isn't about launching an unfinished version of everything you hope to build. It's about offering something focused enough to test, but useful enough to create real value.**
 
 ## Start with the problem you've validated
 
@@ -121,7 +121,7 @@ Distinguish between:
 
 Don't remove features or safeguards that are necessary for safety, accessibility, reliability, privacy, security, or regulatory compliance simply to make the MVP smaller.
 
-**Minimum viable means the smallest version that can deliver and test value responsibly, not the cheapest version you can release.**
+> **Minimum viable means the smallest version that can deliver and test value responsibly, not the cheapest version you can release.**
 
 ## Choose your first users or customers
 
@@ -247,7 +247,7 @@ You might track:
 
 Choose metrics that reflect the value your solution is supposed to deliver.
 
-**Success isn't simply having people sign up. It's learning whether your offering helps the right customers solve a meaningful problem.**
+> **Success isn't simply having people sign up. It's learning whether your offering helps the right customers solve a meaningful problem.**
 
 Decide in advance what results would lead you to continue, improve, change, or stop the approach.
 
@@ -429,6 +429,6 @@ We'll measure success by [KEY METRICS OR EVIDENCE] to determine whether we shoul
 - Have I defined what success and failure would look like?
 - Will the results help me make a meaningful decision about the product?
 
-Consider reviewing your definition with your TechAlliance advisor before committing significant resources to development or recruitment.
+Consider reviewing your definition with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) before committing significant resources to development or recruitment.
 
-**Your MVP or pilot doesn't need to prove that your entire business model works. It should help you answer the next important question about whether your proposed solution delivers value to the customers you want to serve.**
+> **Your MVP or pilot doesn't need to prove (and cannot, for that matter) that your entire business model works. It should help you answer the next important question about whether your proposed solution delivers value to the customers you want to serve.**
