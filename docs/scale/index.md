@@ -40,7 +40,7 @@ As you plan for growth, think about:
 - What partnerships or connections could help my business expand?
 - What risks or challenges should I prepare for as my business grows?
 
-Use these questions to evaluate your readiness for growth, identify areas that need attention, and prepare for conversations with your TechAlliance advisor.
+Use these questions to evaluate your readiness for growth, identify areas that need attention, and prepare for conversations with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/).
 
 ## Your next step
 
