@@ -403,7 +403,7 @@ As your team grows, it becomes increasingly important to communicate and reinfor
 
 For example, a company that values innovation should consider whether its employees have opportunities to challenge assumptions, propose improvements, experiment with new approaches, and share what they've learned.
 
-A company that values accountability should establish clear responsibilities, provide employees with appropriate authority, and evaluate performance consistently.
+A company that values accountability should establish clear responsibilities, provide employees with appropriate authority, and evaluate performance consistently. Additionally, keep in mind that 'A' culture will always exist in any organization, so it's strongly suggested you build it intentionally.
 
 Your stated values should be reflected in how your organization operates.
 
@@ -580,7 +580,7 @@ For each scenario, investigate:
 
 Scenario planning can help your organization prepare for uncertainty and identify strategic decisions that remain appropriate under different conditions.
 
-### McKinsey 7-S Framework
+### [McKinsey 7-S Framework](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/enduring-ideas-the-7-s-framework)
 
 The McKinsey 7-S Framework helps organizations evaluate the alignment between seven interconnected elements of their business.
 
@@ -745,12 +745,6 @@ When your business strategy changes, revisit the objectives and priorities estab
 
 ## Tech support
 
-### [Microsoft Visio](https://www.microsoft.com/microsoft-365/visio/flowchart-software)
-
-Visio provides tools for creating organizational charts, process diagrams, and other visual representations of organizational structures and relationships.
-
-Use it to document your current organizational structure and explore potential future structures.
-
 ### [Lucidchart](https://www.lucidchart.com/)
 
 Lucidchart provides collaborative diagramming tools that can support organizational design, process mapping, responsibility mapping, and strategic planning activities.
@@ -768,22 +762,6 @@ Excel can help you develop skills matrices, responsibility matrices, capability 
 ### [Google Sheets](https://sheets.google.com/)
 
 Google Sheets provides a collaborative environment for developing and maintaining organizational development plans, skills matrices, and strategic objectives.
-
-### [BambooHR](https://www.bamboohr.com/)
-
-BambooHR provides human resources management tools that can help businesses organize employee information and support activities such as recruitment, onboarding, and performance management.
-
-### [HiBob](https://www.hibob.com/)
-
-HiBob provides human resources management tools designed to support activities such as employee management, organizational development, workforce planning, and performance management.
-
-### [Culture Amp](https://www.cultureamp.com/)
-
-Culture Amp provides tools for collecting employee feedback, evaluating engagement, supporting performance management, and identifying employee development opportunities.
-
-### [Microsoft SharePoint](https://www.microsoft.com/microsoft-365/sharepoint/collaboration)
-
-SharePoint can help your organization develop shared knowledge repositories, manage internal documentation, and provide authorized employees with access to important business information.
 
 ### [Confluence](https://www.atlassian.com/software/confluence)
 
@@ -985,6 +963,6 @@ Before implementing your organizational development plan, consider:
 - Do we have a process for challenging our strategic assumptions?
 - Can our organization respond effectively when its strategic direction changes?
 
-Consider reviewing your organizational development plan with your TechAlliance advisor to identify additional opportunities, challenge your assumptions, and explore resources that could support your organization's development.
+Consider reviewing your organizational development plan with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) to identify additional opportunities, challenge your assumptions, and explore resources that could support your organization's development.
 
 As your business grows, continue evaluating whether your organization is equipped to execute its strategy and adapt to changing circumstances.
