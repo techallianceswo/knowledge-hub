@@ -450,17 +450,13 @@ Avoid uploading identifiable customer information, confidential business details
 
 ### [Kromatic - Solution interview](https://kromatic.com/real-startup-book/3-generative-product-research/solution-interview/)
 
-A guide to evaluating proposed solutions with potential customers, exploring feature priorities, understanding pricing signals, and learning from customer feedback.
-
 ### [AngelStar Digital - The Lean Startup: Solution Interview](https://www.angelstardigital.com/lean-startup-solution-interview/)
-
-An introduction to solution interviews using a build-measure-learn approach, including testing a proposed solution, gathering feedback, evaluating features, and refining assumptions.
 
 ## Put it into practice
 
 Conduct your first round of solution interviews using the MVP or pilot you've defined.
 
-**Your goal is to observe how potential customers experience your solution and identify what needs to change before expanding its use.**
+> **Your goal is to observe how potential customers experience your solution and identify what needs to change before expanding its use.**
 
 Start by reviewing your MVP/Pilot definition and selecting the most important assumptions you want to test.
 
@@ -498,7 +494,7 @@ Summarize your findings and identify your next steps.
 
 You may need to fix usability problems, adjust features, reconsider your pricing, or conduct another round of interviews.
 
-Consider reviewing your findings with your TechAlliance advisor to discuss which assumptions are supported and which need further testing.
+Consider reviewing your findings with [your TechAlliance advisor](https://www.techalliance.ca/book-a-call/) to discuss which assumptions are supported and which need further testing.
 
 **Remember:** Solution interviews provide valuable evidence about how customers experience your MVP or pilot, but one successful session doesn't mean your solution is fully validated.
 
